@@ -1,0 +1,9 @@
+{
+  "name": "True Match Mauritius",
+  "description": "A premium dating platform for serious relationships in Mauritius, featuring AI-powered matching and date planning.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
